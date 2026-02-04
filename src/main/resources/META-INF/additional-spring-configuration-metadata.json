@@ -1,0 +1,14 @@
+{
+  "spring.kafka.bootstrap-servers": {
+    "name": "spring.kafka.bootstrap-servers",
+    "type": "java.lang.String",
+    "description": "Kafka bootstrap servers address.",
+    "sourceType": "org.springframework.boot.autoconfigure.kafka.KafkaProperties"
+  },
+  "spring.kafka.producer.acks": {
+    "name": "spring.kafka.producer.acks",
+    "type": "java.lang.String",
+    "description": "Number of acknowledgments the producer requires.",
+    "sourceType": "org.springframework.boot.autoconfigure.kafka.KafkaProperties$Producer"
+  }
+}

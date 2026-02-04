@@ -1,0 +1,49 @@
+@baseUrl = http://localhost:8089
+
+### Create Comment
+POST {{baseUrl}}/api/comments
+Content-Type: application/json
+
+{
+  "postId": 1,
+  "userId": 1333,
+  "userName": "John Doe",
+  "content": "This is an awesome post! Great work!"
+}
+
+### Get Comments by Post ID
+GET {{baseUrl}}/api/comments/post/1
+
+### Get Comment by ID
+GET {{baseUrl}}/api/comments/2
+
+### Like Comment
+POST {{baseUrl}}/api/comments/1/like
+
+### Count Comments by Post
+GET {{baseUrl}}/api/comments/post/1/count
+
+### Delete Comment
+DELETE {{baseUrl}}/api/comments/1
+
+### Create Multiple Comments
+POST {{baseUrl}}/api/comments
+Content-Type: application/json
+
+{
+  "postId": 1,
+  "userId": 456,
+  "userName": "Jane Smith",
+  "content": "I totally agree with this!"
+}
+
+###
+POST {{baseUrl}}/api/comments
+Content-Type: application/json
+
+{
+  "postId": 1,
+  "userId": 789,
+  "userName": "Bob Wilson",
+  "content": "Thanks for sharing this information."
+}
